@@ -1,3 +1,500 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NextGen Resolution - Technology, innovation, engineering and future ideas.">
+<title>NextGen Resolution | Official</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #070b14;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background: #0c1423;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #26354c;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+}
+
+nav a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  background:
+    radial-gradient(ellipse at 50% 20%, #123b65, #070b14 70%);
+}
+
+.hero small {
+  color: #38bdf8;
+  letter-spacing: 5px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 9vw, 75px);
+  line-height: 1.15;
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #aab8cc;
+  font-size: 17px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 13px 28px;
+  background: #0284c7;
+  border-radius: 7px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #0369a1;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.section-title span {
+  color: #38bdf8;
+}
+
+.section-title p {
+  color: #94a3b8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #101b2d;
+  border: 1px solid #263b55;
+  border-radius: 13px;
+  padding: 27px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+}
+
+.card h3 {
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #b0bfd2;
+  font-size: 14px;
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.ceo {
+  text-align: center;
+  max-width: 420px;
+  margin: auto;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  background: #123b65;
+  border: 2px solid #38bdf8;
+  border-radius: 50%;
+  margin: 0 auto 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.role {
+  color: #38bdf8;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status {
+  display: inline-block;
+  color: #4ade80;
+  background: #123326;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  margin-top: 14px;
+}
+
+.contact {
+  text-align: center;
+  background: #101b2d;
+  border: 1px solid #263b55;
+  border-radius: 13px;
+  padding: 35px;
+}
+
+footer {
+  background: #0c1423;
+  text-align: center;
+  padding: 30px 15px;
+  color: #94a3b8;
+  font-size: 13px;
+  border-top: 1px solid #26354c;
+}
+
+footer strong {
+  color: #38bdf8;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    NEXTGEN<span>.</span>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#team">Team</a>
+    <a href="#ideas">Ideas</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+  <small>WELCOME TO THE FUTURE</small>
+
+  <h1>
+    NEXTGEN<br>
+    <span>RESOLUTION</span>
+  </h1>
+
+  <p>
+    Innovating ideas. Engineering solutions.
+    Creating possibilities for tomorrow.
+  </p>
+
+  <a href="#about" class="button">
+    Explore Our Company →
+  </a>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+  <div class="section-title">
+    <h2>About <span>Us</span></h2>
+    <p>Discover NextGen Resolution</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">🌐</div>
+      <h3>Who We Are</h3>
+      <p>
+        NextGen Resolution is an innovation-focused
+        technology company initiative dedicated to
+        developing creative ideas and exploring
+        future technologies.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>Our Mission</h3>
+      <p>
+        To transform creative thinking into
+        meaningful solutions through technology,
+        research and teamwork.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🚀</div>
+      <h3>Our Vision</h3>
+      <p>
+        To explore new possibilities and create
+        innovative solutions for a better future.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+
+<section id="leadership">
+
+  <div class="section-title">
+    <h2>Our <span>Leadership</span></h2>
+    <p>Meet the person behind the vision</p>
+  </div>
+
+  <div class="card ceo">
+
+    <div class="avatar">GS</div>
+
+    <h2>G. Shirish</h2>
+
+    <p class="role">
+      FOUNDER & CHIEF EXECUTIVE OFFICER
+    </p>
+
+    <p style="margin-top:15px">
+      Leading NextGen Resolution with a vision
+      for innovation, technology and creativity.
+    </p>
+
+    <span class="status">FOUNDER</span>
+
+  </div>
+</section>
+
+<!-- TEAM -->
+
+<section id="team">
+
+  <div class="section-title">
+    <h2>Our <span>Team</span></h2>
+    <p>Building the future together</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">👥</div>
+      <h3>Our Members</h3>
+      <p>
+        Our team members contribute their
+        skills, creativity and ideas to
+        our company initiatives.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🤝</div>
+      <h3>Teamwork</h3>
+      <p>
+        Collaboration, communication and
+        shared goals help us develop
+        better solutions.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- INNOVATION HUB -->
+
+<section id="ideas">
+
+  <div class="section-title">
+    <h2>Innovation <span>Hub</span></h2>
+    <p>Ideas that can change tomorrow</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">💡</div>
+      <h3>New Ideas</h3>
+      <p>
+        Discover our latest concepts,
+        creative ideas and innovations.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔬</div>
+      <h3>Research & Development</h3>
+      <p>
+        Exploring technologies and
+        developing future solutions.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚙️</div>
+      <h3>Technology</h3>
+      <p>
+        Exploring engineering, electronics,
+        robotics and software.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+  <div class="section-title">
+    <h2>Our <span>Projects</span></h2>
+    <p>Turning ideas into reality</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">🤖</div>
+      <h3>Technology Projects</h3>
+      <p>
+        Innovative prototypes and
+        engineering developments.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>Future Innovations</h3>
+      <p>
+        New concepts and developments
+        for tomorrow's challenges.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+  <div class="section-title">
+    <h2>Contact <span>Us</span></h2>
+    <p>Connect with NextGen Resolution</p>
+  </div>
+
+  <div class="contact">
+    <h3>Let's Build the Future Together</h3>
+    <p style="color:#aab8cc;margin-top:12px">
+      Official website of NextGen Resolution.
+    </p>
+    <p style="color:#38bdf8;margin-top:12px">
+      Official contact details coming soon.
+    </p>
+  </div>
+
+</section>
+
+<footer>
+  <strong>NEXTGEN RESOLUTION</strong>
+  <br>
+  Innovate. Create. Resolve.
+  <br><br>
+  © 2026 NextGen Resolution.
+  All Rights Reserved.
+</footer>
+
+</body>
+</html>
+
